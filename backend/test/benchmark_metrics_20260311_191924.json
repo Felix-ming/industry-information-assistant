@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-03-11T19:19:24.175464",
+  "project": "industry_information_assistant",
+  "benchmarks": {
+    "text2sql": {
+      "safe_sql_valid_rate": 1.0,
+      "unsafe_sql_block_rate": 1.0,
+      "execute_success_rate": 1.0,
+      "query_pipeline_success_rate": 1.0,
+      "execute_latency_ms_p50": 0.01,
+      "execute_latency_ms_p95": 0.01,
+      "query_latency_ms_p50": 0.01,
+      "query_latency_ms_p95": 0.01,
+      "avg_rows_per_query": 4.6,
+      "sample_size": {
+        "safe_sql": 5,
+        "unsafe_sql": 7,
+        "pipeline_queries": 4
+      }
+    },
+    "redis_short_memory": {
+      "skipped": true,
+      "reason": "Redis unavailable: No module named 'redis'"
+    }
+  },
+  "duration_ms": 9.45
+}
